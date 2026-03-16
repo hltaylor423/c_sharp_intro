@@ -1,0 +1,14 @@
+/Users/hannahtaylor/c_sharp_intro/ConsoleApp7/obj/Debug/net10.0/ConsoleApp7.GeneratedMSBuildEditorConfig.editorconfig
+/Users/hannahtaylor/c_sharp_intro/ConsoleApp7/obj/Debug/net10.0/ConsoleApp7.AssemblyInfoInputs.cache
+/Users/hannahtaylor/c_sharp_intro/ConsoleApp7/obj/Debug/net10.0/ConsoleApp7.AssemblyInfo.cs
+/Users/hannahtaylor/c_sharp_intro/ConsoleApp7/obj/Debug/net10.0/ConsoleApp7.csproj.CoreCompileInputs.cache
+/Users/hannahtaylor/c_sharp_intro/ConsoleApp7/bin/Debug/net10.0/ConsoleApp7
+/Users/hannahtaylor/c_sharp_intro/ConsoleApp7/bin/Debug/net10.0/ConsoleApp7.deps.json
+/Users/hannahtaylor/c_sharp_intro/ConsoleApp7/bin/Debug/net10.0/ConsoleApp7.runtimeconfig.json
+/Users/hannahtaylor/c_sharp_intro/ConsoleApp7/bin/Debug/net10.0/ConsoleApp7.dll
+/Users/hannahtaylor/c_sharp_intro/ConsoleApp7/bin/Debug/net10.0/ConsoleApp7.pdb
+/Users/hannahtaylor/c_sharp_intro/ConsoleApp7/obj/Debug/net10.0/ConsoleApp7.dll
+/Users/hannahtaylor/c_sharp_intro/ConsoleApp7/obj/Debug/net10.0/refint/ConsoleApp7.dll
+/Users/hannahtaylor/c_sharp_intro/ConsoleApp7/obj/Debug/net10.0/ConsoleApp7.pdb
+/Users/hannahtaylor/c_sharp_intro/ConsoleApp7/obj/Debug/net10.0/ConsoleApp7.genruntimeconfig.cache
+/Users/hannahtaylor/c_sharp_intro/ConsoleApp7/obj/Debug/net10.0/ref/ConsoleApp7.dll

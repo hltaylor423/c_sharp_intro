@@ -1,0 +1,14 @@
+/Users/hannahtaylor/c_sharp_intro/ConsoleApp6/bin/Debug/net10.0/ConsoleApp6
+/Users/hannahtaylor/c_sharp_intro/ConsoleApp6/bin/Debug/net10.0/ConsoleApp6.deps.json
+/Users/hannahtaylor/c_sharp_intro/ConsoleApp6/bin/Debug/net10.0/ConsoleApp6.runtimeconfig.json
+/Users/hannahtaylor/c_sharp_intro/ConsoleApp6/bin/Debug/net10.0/ConsoleApp6.dll
+/Users/hannahtaylor/c_sharp_intro/ConsoleApp6/bin/Debug/net10.0/ConsoleApp6.pdb
+/Users/hannahtaylor/c_sharp_intro/ConsoleApp6/obj/Debug/net10.0/ConsoleApp6.GeneratedMSBuildEditorConfig.editorconfig
+/Users/hannahtaylor/c_sharp_intro/ConsoleApp6/obj/Debug/net10.0/ConsoleApp6.AssemblyInfoInputs.cache
+/Users/hannahtaylor/c_sharp_intro/ConsoleApp6/obj/Debug/net10.0/ConsoleApp6.AssemblyInfo.cs
+/Users/hannahtaylor/c_sharp_intro/ConsoleApp6/obj/Debug/net10.0/ConsoleApp6.csproj.CoreCompileInputs.cache
+/Users/hannahtaylor/c_sharp_intro/ConsoleApp6/obj/Debug/net10.0/ConsoleApp6.dll
+/Users/hannahtaylor/c_sharp_intro/ConsoleApp6/obj/Debug/net10.0/refint/ConsoleApp6.dll
+/Users/hannahtaylor/c_sharp_intro/ConsoleApp6/obj/Debug/net10.0/ConsoleApp6.pdb
+/Users/hannahtaylor/c_sharp_intro/ConsoleApp6/obj/Debug/net10.0/ConsoleApp6.genruntimeconfig.cache
+/Users/hannahtaylor/c_sharp_intro/ConsoleApp6/obj/Debug/net10.0/ref/ConsoleApp6.dll

@@ -1,0 +1,14 @@
+/Users/hannahtaylor/c_sharp_intro/ConsoleApp8/obj/Debug/net10.0/ConsoleApp8.GeneratedMSBuildEditorConfig.editorconfig
+/Users/hannahtaylor/c_sharp_intro/ConsoleApp8/obj/Debug/net10.0/ConsoleApp8.AssemblyInfoInputs.cache
+/Users/hannahtaylor/c_sharp_intro/ConsoleApp8/obj/Debug/net10.0/ConsoleApp8.AssemblyInfo.cs
+/Users/hannahtaylor/c_sharp_intro/ConsoleApp8/obj/Debug/net10.0/ConsoleApp8.csproj.CoreCompileInputs.cache
+/Users/hannahtaylor/c_sharp_intro/ConsoleApp8/bin/Debug/net10.0/ConsoleApp8
+/Users/hannahtaylor/c_sharp_intro/ConsoleApp8/bin/Debug/net10.0/ConsoleApp8.deps.json
+/Users/hannahtaylor/c_sharp_intro/ConsoleApp8/bin/Debug/net10.0/ConsoleApp8.runtimeconfig.json
+/Users/hannahtaylor/c_sharp_intro/ConsoleApp8/bin/Debug/net10.0/ConsoleApp8.dll
+/Users/hannahtaylor/c_sharp_intro/ConsoleApp8/bin/Debug/net10.0/ConsoleApp8.pdb
+/Users/hannahtaylor/c_sharp_intro/ConsoleApp8/obj/Debug/net10.0/ConsoleApp8.dll
+/Users/hannahtaylor/c_sharp_intro/ConsoleApp8/obj/Debug/net10.0/refint/ConsoleApp8.dll
+/Users/hannahtaylor/c_sharp_intro/ConsoleApp8/obj/Debug/net10.0/ConsoleApp8.pdb
+/Users/hannahtaylor/c_sharp_intro/ConsoleApp8/obj/Debug/net10.0/ConsoleApp8.genruntimeconfig.cache
+/Users/hannahtaylor/c_sharp_intro/ConsoleApp8/obj/Debug/net10.0/ref/ConsoleApp8.dll
